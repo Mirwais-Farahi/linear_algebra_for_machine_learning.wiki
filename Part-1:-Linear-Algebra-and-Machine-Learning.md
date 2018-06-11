@@ -20,4 +20,5 @@ learning, natural language processing, and recommender systems.
 8. Latent Semantic Analysis
 9. Recommender Systems
 10. Deep Learning
+
 We will explain all of the above examples using datasets and real-world problems. But before that, let's start with linear algebra concepts, meanwhile, will build python based libraries for linear algebra. 
