@@ -1,4 +1,4 @@
-### Part-1: Linear Algebra and Machine Learning
+### Linear Algebra and Machine Learning
 Linear algebra is a sub-field of mathematics concerned with vectors, matrices, and linear
 transforms. It is a key foundation to the field of machine learning from notations used to
 describe the operation of algorithms, to the implementation of algorithms in code.
